@@ -6,3 +6,7 @@ spring:
       chat:
         options:
           model: gpt-4o-mini
+logging:
+  level:
+    org.springframework.ai: DEBUG
+    org.springframework.web.reactive.function.client: DEBUG

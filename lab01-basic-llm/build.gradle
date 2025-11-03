@@ -11,10 +11,8 @@ java {
     toolchain { languageVersion = JavaLanguageVersion.of(21) }
 }
 
-/* ✅ 여기가 중요 */
 repositories {
     mavenCentral()
-    // Spring AI가 M 버전일 때 필요한 경우가 있어요(안되면 켜세요)
     maven { url 'https://repo.spring.io/milestone' }
 }
 
@@ -22,6 +20,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-webflux'
     implementation 'org.springframework.boot:spring-boot-starter-validation'
     implementation 'org.springframework.ai:spring-ai-openai-spring-boot-starter:1.0.0-M3'
+    implementation 'org.springframework:spring-web'
 
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
 }
